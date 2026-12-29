@@ -37,7 +37,7 @@ Your code stays in your own public repository, and you only submit a link to it 
 
 ## Made by SGI
 
-* **[Discord Remote](./official/discord-remote)** - Control SGI from a Discord server, and see how your idling, card farming and achievements are going
+* **[Discord Remote](./official/discord-remote)** - Get notified in Discord about card drops, achievements, free games and more, and control SGI from your own server
 * **[Free Game Alerts](./official/free-game-alerts)** - See what Epic and GOG are giving away, and get a notification for each new game
 * **[Steam Chat](./official/steam-chat)** - Chat with Steam friends and groups, and reply automatically while you idle
 * **[Trade Manager](./official/trade-manager)** - Send and answer trade offers, spot bad ones, and swap spare trading cards
