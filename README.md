@@ -48,6 +48,7 @@ Plugins with<img src="./.github/official.svg" alt="Official" title="Official" wi
 | **[Discord&nbsp;Remote<img src="./.github/official.svg" alt="Official" title="Official" width="22" align="absmiddle">](./official/discord-remote)** | Get notified in Discord about card drops, achievements, free games and more, and control SGI from your own server | Steam&nbsp;Game&nbsp;Idler |
 | **[Free&nbsp;Game&nbsp;Alerts<img src="./.github/official.svg" alt="Official" title="Official" width="22" align="absmiddle">](./official/free-game-alerts)** | See what Epic, GOG, itch.io and other stores are giving away, and get a notification for new games | Steam&nbsp;Game&nbsp;Idler |
 | **[Steam&nbsp;Chat<img src="./.github/official.svg" alt="Official" title="Official" width="22" align="absmiddle">](./official/steam-chat)** | Chat with Steam friends and groups, and reply automatically while you idle | Steam&nbsp;Game&nbsp;Idler |
+| **[Steam&nbsp;Discord&nbsp;Presence](https://github.com/itzExtinct7/sgi-discord-plugin/tree/5320269c8dce443bc7a17f667fe79a60786b2b7d)** | Show your Steam Game Idler session on Discord with custom activity details, artwork and session timers | Vinster&nbsp;Dourado |
 | **[Trade&nbsp;Manager<img src="./.github/official.svg" alt="Official" title="Official" width="22" align="absmiddle">](./official/trade-manager)** | Send and answer trade offers, spot bad ones, and swap spare trading cards | Steam&nbsp;Game&nbsp;Idler |
 
 <!-- plugins:end -->
